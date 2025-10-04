@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Main Template CSS -->
+    <link rel="stylesheet" href="CSS/master.css">
+    <!-- Render All Element Normally -->
+    <link rel="stylesheet" href="CSS/normalize.css">
+    <!-- font Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+        integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=SUSE+Mono:ital,wght@0,100..800;1,100..800&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Ink:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+
+    <!-- Start Setting Box -->
+    <div class="setting-box">
+        <div class="toggle-setting">
+            <i class="fa fa-gear"></i>
+        </div>
+
+        <div class="setting-container">
+            <div class="option-box">
+                <button class="reset" data-translate="reset">reset</button>
+                <h4 data-translate="color">Color</h4>
+                <ul class="colors-list">
+                    <li class="active" data-color="#FF9800"></li>
+                    <li data-color="#E91E63"></li>
+                    <li data-color="#009688"></li>
+                    <li data-color="#03A9F4"></li>
+                    <li data-color="#4CAF50"></li>
+                </ul>
+            </div>
+            <div class="option-box">
+                <h4 data-translate="size">Size</h4>
+                <select name="" id="size">
+                    <option value="16px">16</option>
+                    <option value="18px">18</option>
+                    <option value="20px">20</option>
+                    <option value="22px">22</option>
+                    <option value="24px">24</option>
+                </select>
+            </div>
+            <div class="option-box">
+                <h4 data-translate="family">Family</h4>
+                <select name="" id="family">
+                    <option value="SUSE Mono" data-translate="SUSE">SUSE Mono</option>
+                    <option value="Open Sans" data-translate="Open">Open Sans</option>
+                    <option value="Cairo" data-translate="Cairo">Cairo</option>
+                    <option value="Playfair Display" data-translate="Playfair">Playfair Display</option>
+                    <option value="Dancing Script" data-translate="Dancing">Dancing Script</option>
+                    <option value="Finger Paint" data-translate="Finger">Finger Paint</option>
+                </select>
+            </div>
+            <div class="option-box">
+                <h4 class="h4" data-translate="bgRandom">background Random</h4>
+                <div class="random-background">
+                    <span class="yes active" data-background="yes" data-translate="yes">yes</span>
+                    <span class="no" data-background="no" data-translate="no">no</span>
+                </div>
+            </div>
+            <div class="option-box">
+                <h4 data-translate="language">language</h4>
+                <!-- Start  language Switcher-->
+                <div class="language-switcher">
+                    <button class="lang-btn" id="lang-btn">
+                        <i class="fa fa-language"></i>
+                        <span id="current-lang" data-translate="en">English</span>
+                    </button>
+                </div>
+                <!-- End  language Switcher-->
+            </div>
+
+        </div>
+    </div>
+    <!-- End Setting Box -->
+
+    <!-- Start Nav Bullets -->
+    <div class="nav-bullets">
+        <div class="bullet" data-section="about" data-translate="about"></div>
+        <div class="bullet" data-section="skills" data-translate="Skills"></div>
+        <div class="bullet" data-section="gallery" data-translate="Gallery"></div>
+        <div class="bullet" data-section="timeline" data-translate="TimeLine"></div>
+        <div class="bullet" data-section="featuers" data-translate="Featuers"></div>
+        <div class="bullet" data-section="testimonials" data-translate="Testimonials"></div>
+    </div>
+    <!-- End Nav Bullets -->
+
+    <!-- Start Leading Page -->
+    <div class="leading-page">
+        <div class="overlay"></div>
+        <div class="container">
+            <div class="logo" data-translate="logo">special Design</div>
+            <i class="fa fa-bars"></i>
+            <ul>
+                <li><a href="#" class="active" data-section=".about" data-translate="about">About</a></li>
+                <li><a href="#" data-translate="Skills" data-section=".skills">Skills</a></li>
+                <li><a href="#" data-translate="Gallery" data-section=".gallery">Gallery</a></li>
+                <li><a href="#" data-translate="TimeLine" data-section=".timeline">TimeLine</a></li>
+                <li><a href="#" data-translate="Featuers" data-section=".timeline">Featuers</a></li>
+                <li><a href="#" data-translate="Testimonials" data-section=".testimonials">Testimonials</a></li>
+            </ul>
+        </div>
+        <div class="introduction-text">
+            <h1 data-translate="mainTitle">we <span>Creative</span> Agency</h1>
+            <p data-translate="mainDesc">Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus odit nihil
+                ullam nesciunt quidem iste</p>
+        </div>
+    </div>
+
+    <!-- Start About -->
+    <div class="about">
+        <div class="container">
+            <div class="text">
+                <h2 data-translate="ab">About Us</h2>
+                <p data-translate="p">I am a passionate Software and Web Developer with strong skills in building
+                    modern, user-friendly, and efficient applications.
+                    I enjoy solving problems through clean code and innovative solutions. My focus is on continuous
+                    learning and improving my
+                    technical abilities to deliver high-quality projects. I am eager to contribute to impactful teams
+                    and grow professionally
+                    in the software development field.</p>
+            </div>
+            <div class="image">
+                <img src="img/about-us.jpg" alt="image is not found">
+            </div>
+        </div>
+    </div>
+    <!-- end About -->
+
+    <!-- Start  Our Skills -->
+    <div class="skills">
+        <h4 class="headding" data-translate="our">Our Skills</h4>
+        <div class="container">
+            <div class="box">
+                <h3 data-translate="html">HTML</h3>
+                <div class="one">
+                    <span data-progress="80%"></span>
+                </div>
+            </div>
+            <div class="box">
+                <h3 data-translate="css">CSS</h3>
+                <div class="two">
+                    <span data-progress="70%"></span>
+                </div>
+            </div>
+            <div class="box">
+                <h3 data-translate="js">JavaScript</h3>
+                <div class="three">
+                    <span data-progress="90%"></span>
+                </div>
+            </div>
+            <div class="box">
+                <h3 data-translate="py">Python</h3>
+                <div class="four">
+                    <span data-progress="80%"></span>
+                </div>
+            </div>
+            <div class="box">
+                <h3 data-translate="php">PHP</h3>
+                <div class="five">
+                    <span data-progress="90%"></span>
+                </div>
+            </div>
+            <div class="box">
+                <h3 data-translate="MySQL">MySQL</h3>
+                <div class="six">
+                    <span data-progress="70%"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End  Our Skills -->
+
+    <!-- Start Our Gallery -->
+    <div class="gallery">
+        <h4 class="headding" data-translate="ga">Our Gallery</h4>
+        <div class="container">
+            <div class="image"><img src="img/01.jpg" alt="Image One" data-translate="one"></div>
+            <div class="image"><img src="img/02.jpg" alt="Image Two" data-translate="two"></div>
+            <div class="image"><img src="img/03.jpg" alt="Image Three" data-translate="three"></div>
+            <div class="image"><img src="img/04.jpg" alt="Image Four" data-translate="four"></div>
+            <div class="image"><img src="img/05.jpg" alt="Image Five" data-translate="five"></div>
+            <div class="image"><img src="img/06.png" alt="Image Six" data-translate="six"></div>
+            <div class="image"><img src="img/07.jpg" alt="Image Seven" data-translate="seven"></div>
+            <div class="image"><img src="img/08.jpg" alt="Image Eight" data-translate="eight"></div>
+            <div class="image"><img src="img/09.jpg" alt="Image Nine" data-translate="nine"></div>
+            <div class="image"><img src="img/10.jpg" alt="Image Ten" data-translate="ten"></div>
+        </div>
+    </div>
+    <!-- End Our Gallery -->
+
+    <!-- Start TimeLine -->
+    <div class="timeline">
+        <div class="container">
+            <div class="timeline-content">
+                <div class="year">2018</div>
+                <div class="left">
+                    <div class="content">
+                        <h3 data-translate="Testing">Testing Heading</h3>
+                        <p data-translate="lorem">Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga
+                            recusandae quos quas quia ex
+                            dolor voluptas qui quidem accusantium quo placeat consectetur earum, voluptatum at nostrum
+                            aliquid. Nobis, tempore modi!</p>
+                    </div>
+                </div>
+                <div class="clear"></div>
+                <div class="right">
+                    <div class="content">
+                        <h3 data-translate="Testing">Testing Heading</h3>
+                        <p data-translate="lorem">Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga
+                            recusandae quos quas quia ex
+                            dolor voluptas qui quidem accusantium quo placeat consectetur earum, voluptatum at nostrum
+                            aliquid. Nobis, tempore modi!</p>
+                    </div>
+                </div>
+
+            </div>
+            <div class="timeline-content">
+                <div class="year">2016</div>
+                <div class="left">
+                    <div class="content">
+                        <h3 data-translate="Testing">Testing Heading</h3>
+                        <p data-translate="lorem">Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga
+                            recusandae quos quas quia ex
+                            dolor voluptas qui quidem accusantium quo placeat consectetur earum, voluptatum at nostrum
+                            aliquid. Nobis, tempore modi!</p>
+                    </div>
+                </div>
+                <div class="clear"></div>
+                <div class="left">
+                    <div class="content">
+                        <h3 data-translate="Testing">Testing Heading</h3>
+                        <p data-translate="lorem">Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga
+                            recusandae quos quas quia ex
+                            dolor voluptas qui quidem accusantium quo placeat consectetur earum, voluptatum at nostrum
+                            aliquid. Nobis, tempore modi!</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!-- end TimeLine -->
+
+    <!-- Start Featuers -->
+    <div class="featuers">
+        <h4 class="headding" data-translate="featuers">Our Features</h4>
+        <div class="container">
+            <div class="box">
+                <div class="image"><img src="img/programming.svg" alt=""></div>
+                <h4 data-translate="development">Development</h4>
+                <p data-translate="mobileDesc">We are professional marketeers, we will do anything you imagine in no
+                    time.</p>
+            </div>
+            <div class="box">
+                <div class="image"><img src="img/advertising.svg" alt=""></div>
+                <h4 data-translate="marketing">Marketing</h4>
+                <p data-translate="mobileDesc">We are professional marketeers, we will do anything you imagine in no
+                    time.</p>
+            </div>
+            <div class="box">
+                <div class="image"><img src="img/hosting-icon.svg" alt=""></div>
+                <h4 data-translate="hosting">Hosting</h4>
+                <p data-translate="mobileDesc">We are professional marketeers, we will do anything you imagine in no
+                    time.</p>
+            </div>
+            <div class="box">
+                <div class="image"><img src="img/mobile-app.svg" alt=""></div>
+                <h4 data-translate="mobile">Mobile Develope</h4>
+                <p data-translate="mobileDesc">We are professional marketeers, we will do anything you imagine in no
+                    time.</p>
+            </div>
+            <div class="box">
+                <div class="image"><img src="img/graphic-design.svg" alt=""></div>
+                <h4 data-translate="cloud">Cloud and Servers</h4>
+                <p data-translate="mobileDesc">We are professional marketeers, we will do anything you imagine in no
+                    time.</p>
+            </div>
+            <div class="box">
+                <div class="image"><img src="img/web-design.svg" alt=""></div>
+                <h4 data-translate="seo">Seo</h4>
+                <p data-translate="mobileDesc">We are professional marketeers, we will do anything you imagine in no
+                    time.</p>
+            </div>
+        </div>
+    </div>
+    <!-- End Featuers -->
+
+    <!-- Start Testimonials -->
+    <div class="testimonials">
+        <h2 data-translate="testimonials">Testimonials</h2>
+        <div class="container">
+            <div class="box">
+                <p data-translate="iam">Iam very happy with the product its amazing and i recieve it very fast and the
+                    price was amazing.</p>
+                <h4 data-translate="ahmed">Ahmed Mosaad</h4>
+                <p data-translate="CEO"> CEO At Company</p>
+            </div>
+            <div class="box">
+                <p data-translate="iam">Iam very happy with the product its amazing and i recieve it very fast and the
+                    price was amazing.</p>
+                <h4 data-translate="Mohammad">Mohammad Ibrahim</h4>
+                <p data-translate="CEO"> CEO At Company</p>
+            </div>
+            <div class="box">
+                <p data-translate="iam">Iam very happy with the product its amazing and i recieve it very fast and the
+                    price was amazing.</p>
+                <h4 data-translate="Sherief">Sherief Ashraf</h4>
+                <p data-translate="CEO"> CEO At Company</p>
+            </div>
+        </div>
+    </div>
+    <!-- End Testimonials -->
+
+
+    <!-- Start Contact US-->
+    <div class="contact">
+        <h2 data-translate="contact" class="headding">Contact Us</h2>
+        <div class="overlay"></div>
+        <div class="container">
+       <div class="f">
+        <form>
+        <div class="parent">
+            <div class="box">
+                <input type="text" placeholder="Your Name" data-translate="input_name" dir="auto">
+                <input type="tel" placeholder="Your Phone" data-translate="input_phone" dir="auto">
+                <input type="email" placeholder="Your Email" data-translate="input_email" dir="auto">
+                <input type="text" placeholder="Your Subject" data-translate="input_subject" dir="auto">
+            </div>
+            <div class="box">
+                <textarea name="" id="" placeholder="Message"  data-translate="message1"></textarea>
+                <button value="Send" data-translate="send">Send</button>
+            </div>
+        </div>
+        </form>
+       </div>
+        </div>
+    </div>
+    <!-- End Contact US-->
+
+    <!-- Start Footer -->
+     <div class="footer" data-translate="footer">
+            Created With Love By Mohammad Akram
+    </div>
+    <!-- End Footer -->
+
+
+    <!-- End Leading Page -->
+    <button class="btn-up" aria-label="Scroll to top">
+        <i class="fa fa-arrow-up"></i>
+    </button>
+    <script src="JS/master.js"></script>
+</body>
+
+</html>
